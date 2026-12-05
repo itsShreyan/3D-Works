@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Shreyan — Selected Work</title>
+<title>Shreyan — 3D Modelling</title>
 
 <style>
 * {
@@ -54,25 +54,23 @@ h1 {
 
 .projects {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 18px;
 }
 
 /* PROJECT CARD */
 
 .project {
-    position: relative;
-    min-height: 308px;
+    min-height: 390px;
     border: 1px solid #292929;
     background: #111111;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    padding: 24px;
     overflow: hidden;
     text-decoration: none;
     color: inherit;
-    transition: 0.3s ease;
+    transition: border-color 0.3s, background 0.3s;
 }
 
 .project:hover {
@@ -80,22 +78,21 @@ h1 {
     background: #151515;
 }
 
-/* CENTER TEXT */
+/* PROJECT IMAGE */
 
-.visual {
-    flex: 1;
-    display: grid;
-    place-items: center;
-    color: #414143;
-    font-size: clamp(42px, 4.5vw, 70px);
-    font-weight: 750;
-    letter-spacing: -0.065em;
-    transition: 0.3s ease;
+.project-image {
+    height: 300px;
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    filter: brightness(0.82);
+    transition: filter 0.35s, transform 0.5s;
 }
 
-.project:hover .visual {
-    color: #777;
-    transform: scale(1.04);
+.project:hover .project-image {
+    filter: brightness(1);
+    transform: scale(1.025);
 }
 
 /* PROJECT DETAILS */
@@ -104,7 +101,8 @@ h1 {
     display: flex;
     justify-content: space-between;
     align-items: end;
-    gap: 16px;
+    gap: 12px;
+    padding: 20px 24px 22px;
 }
 
 h2 {
@@ -118,20 +116,26 @@ h2 {
 .description {
     color: #888;
     font-size: 11px;
-    line-height: 1.4;
+    line-height: 1.5;
 }
 
 .number {
     color: #888;
     font-size: 10px;
     white-space: nowrap;
-    padding-bottom: 1px;
 }
 
-/* MOBILE RESPONSIVE */
+/* TABLET */
 
-@media (max-width: 700px) {
+@media (max-width: 850px) {
+    .projects {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
 
+/* MOBILE */
+
+@media (max-width: 560px) {
     .page {
         width: calc(100% - 36px);
         padding-top: 42px;
@@ -147,14 +151,18 @@ h2 {
     }
 
     .project {
-        min-height: 260px;
-        padding: 20px;
+        min-height: 340px;
     }
 
-    .count {
-        font-size: 9px;
+    .project-image {
+        height: 250px;
+    }
+
+    .project-info {
+        padding: 18px 20px 20px;
     }
 }
+
 </style>
 </head>
 
@@ -165,27 +173,29 @@ h2 {
     <!-- HEADER -->
 
     <header class="heading">
-        <h1>Selected work.</h1>
-        <span class="count">02 / Projects</span>
+        <h1>3D Modelling.</h1>
+        <span class="count">03 / Projects</span>
     </header>
 
-    <!-- PROJECTS -->
+    <!-- PROJECT CARDS -->
 
     <section class="projects">
 
-        <!-- PROJECT 01 -->
+        <!-- 01 CHARACTER -->
 
-        <a href="#3d-art" class="project">
+        <a href="#character" class="project">
 
-            <div class="visual">
-                3D / 01
-            </div>
+            <img
+                class="project-image"
+                src="Characters.webp"
+                alt="3D Character Artwork"
+            >
 
             <div class="project-info">
                 <div>
-                    <h2>3D Art &amp; Assets</h2>
+                    <h2>Character</h2>
                     <p class="description">
-                        Modelling · Texturing · Look Development
+                        Character Design · Sculpting · Texturing
                     </p>
                 </div>
 
@@ -194,19 +204,22 @@ h2 {
 
         </a>
 
-        <!-- PROJECT 02 -->
 
-        <a href="#world-building" class="project">
+        <!-- 02 GAME PROPS -->
 
-            <div class="visual">
-                WORLDS
-            </div>
+        <a href="#game-props" class="project">
+
+            <img
+                class="project-image"
+                src="Game Props.webp"
+                alt="3D Game Props Artwork"
+            >
 
             <div class="project-info">
                 <div>
-                    <h2>World Building</h2>
+                    <h2>Game Props</h2>
                     <p class="description">
-                        Environment · Level Design · Lighting
+                        Modelling · Texturing · PBR
                     </p>
                 </div>
 
@@ -215,44 +228,26 @@ h2 {
 
         </a>
 
-        <!-- PROJECT 03 -->
 
-        <a href="#interactive-experiences" class="project">
+        <!-- 03 HARD SURFACE -->
 
-            <div class="visual">
-                PLAY
-            </div>
+        <a href="#hard-surface" class="project">
+
+            <img
+                class="project-image"
+                src="Hard Surface.webp"
+                alt="3D Hard Surface Artwork"
+            >
 
             <div class="project-info">
                 <div>
-                    <h2>Interactive Experiences</h2>
+                    <h2>Hard Surface</h2>
                     <p class="description">
-                        Game Design · Gameplay · Prototyping
+                        Product Modelling · Detailing · Rendering
                     </p>
                 </div>
 
                 <span class="number">03 ↗</span>
-            </div>
-
-        </a>
-
-        <!-- PROJECT 04 -->
-
-        <a href="#motion-sound" class="project">
-
-            <div class="visual">
-                MOTION
-            </div>
-
-            <div class="project-info">
-                <div>
-                    <h2>Motion &amp; Sound</h2>
-                    <p class="description">
-                        Motion Graphics · Animation · Sound Design
-                    </p>
-                </div>
-
-                <span class="number">04 ↗</span>
             </div>
 
         </a>
