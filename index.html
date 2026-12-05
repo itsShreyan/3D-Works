@@ -1,114 +1,161 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Shreyan — multidisciplinary 3D artist and game designer." />
-  <title>Shreyan — Creative Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Selected work by Shreyan.">
+  <title>Shreyan — Selected Work</title>
   <style>
-    :root { --bg:#080808; --fg:#f4f4f0; --muted:#92928d; --line:#292929; --accent:#c8ff3d; }
-    * { box-sizing:border-box; margin:0; padding:0; }
-    html { scroll-behavior:smooth; }
-    body { background:var(--bg); color:var(--fg); font-family:Arial, Helvetica, sans-serif; }
-    a { color:inherit; text-decoration:none; }
-    .wrap { width:min(1240px, calc(100% - 64px)); margin:auto; }
-    nav { height:82px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); }
-    .brand { font-size:18px; font-weight:700; letter-spacing:-.06em; }
-    .nav-links { display:flex; gap:30px; color:#b9b9b4; font-size:12px; text-transform:uppercase; letter-spacing:.12em; }
-    .nav-links a:hover, .contact a:hover { color:var(--accent); }
-    .hero { min-height:690px; display:flex; flex-direction:column; justify-content:center; padding:100px 0 90px; position:relative; }
-    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.2em; font-size:11px; margin-bottom:28px; }
-    h1 { font-size:clamp(76px, 17vw, 220px); line-height:.78; letter-spacing:-.105em; font-weight:700; }
-    .hero-bottom { display:flex; justify-content:space-between; align-items:flex-end; gap:30px; margin-top:68px; }
-    .intro { max-width:480px; color:#b7b7b2; font-size:clamp(16px, 2vw, 21px); line-height:1.55; }
-    .scroll { color:var(--muted); font-size:10px; letter-spacing:.18em; text-transform:uppercase; }
-    section { padding:100px 0; border-top:1px solid var(--line); }
-    .section-head { display:flex; justify-content:space-between; gap:24px; margin-bottom:54px; align-items:baseline; }
-    .section-head h2 { font-size:clamp(34px, 6vw, 68px); letter-spacing:-.07em; }
-    .section-head span { color:var(--muted); font-size:11px; letter-spacing:.12em; text-transform:uppercase; }
-    .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:70px; }
-    .about-copy { color:#b7b7b2; font-size:clamp(18px, 2.2vw, 25px); line-height:1.5; max-width:650px; }
-    .skills { display:grid; grid-template-columns:1fr 1fr; gap:0 34px; }
-    .skill { padding:17px 0; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; gap:12px; font-size:14px; }
-    .skill small { color:var(--muted); }
-    .projects { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
-    .project { min-height:310px; border:1px solid var(--line); background:#111; padding:24px; display:flex; flex-direction:column; justify-content:space-between; transition:border-color .25s, transform .25s; }
-    .project:hover { border-color:#777; transform:translateY(-4px); }
-    .project-visual { flex:1; min-height:170px; display:grid; place-items:center; color:#444; font-size:clamp(34px, 6vw, 72px); font-weight:700; letter-spacing:-.08em; }
-    .project-meta { display:flex; justify-content:space-between; align-items:end; gap:15px; }
-    .project h3 { font-size:20px; letter-spacing:-.04em; }
-    .project p { color:var(--muted); font-size:11px; margin-top:7px; }
-    .project .number { color:var(--muted); font-size:11px; }
-    .contact { display:flex; justify-content:space-between; align-items:flex-end; gap:30px; }
-    .contact h2 { font-size:clamp(48px, 10vw, 120px); line-height:.85; letter-spacing:-.09em; }
-    .contact-side { color:var(--muted); font-size:13px; line-height:2; text-align:right; }
-    .contact-side a { color:var(--fg); border-bottom:1px solid #666; }
-    footer { border-top:1px solid var(--line); padding:22px 0; display:flex; justify-content:space-between; color:var(--muted); font-size:10px; letter-spacing:.1em; text-transform:uppercase; }
-    @media (max-width:700px) {
-      .wrap { width:min(100% - 36px, 1240px); }
-      nav { height:68px; } .nav-links { gap:14px; font-size:9px; }
-      .hero { min-height:590px; padding:80px 0; }
-      .hero-bottom, .section-head, .contact { align-items:flex-start; flex-direction:column; }
-      .about-grid, .projects { grid-template-columns:1fr; gap:35px; }
-      .skills { grid-template-columns:1fr; }
-      section { padding:72px 0; }
-      .contact-side { text-align:left; }
-      footer { gap:14px; flex-wrap:wrap; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { color-scheme: dark; }
+    html { min-height: 100%; background: #080808; }
+    body {
+      min-height: 100vh;
+      background: #080808;
+      color: #f4f4f2;
+      font-family: Arial, Helvetica, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page {
+      width: min(1232px, calc(100% - 64px));
+      margin: 0 auto;
+      padding: 68px 0 80px;
+    }
+    .heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 58px;
+    }
+    h1 {
+      font-size: clamp(42px, 4.2vw, 68px);
+      line-height: .98;
+      letter-spacing: -.075em;
+      font-weight: 750;
+    }
+    .count {
+      color: #858585;
+      font-size: 11px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding-right: 1px;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .project {
+      position: relative;
+      min-height: 308px;
+      border: 1px solid #292929;
+      background: #111;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 24px;
+      overflow: hidden;
+      transition: border-color .25s ease, background .25s ease;
+    }
+    .project:hover {
+      border-color: #555;
+      background: #141414;
+    }
+    .visual {
+      flex: 1;
+      display: grid;
+      place-items: center;
+      color: #414143;
+      font-size: clamp(42px, 4.5vw, 70px);
+      font-weight: 750;
+      letter-spacing: -.065em;
+      user-select: none;
+    }
+    .project-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 16px;
+    }
+    h2 {
+      font-size: 19px;
+      line-height: 1.15;
+      letter-spacing: -.045em;
+      font-weight: 700;
+      margin-bottom: 7px;
+    }
+    .description {
+      color: #888;
+      font-size: 11px;
+      line-height: 1.4;
+    }
+    .number {
+      color: #888;
+      font-size: 10px;
+      white-space: nowrap;
+      padding-bottom: 1px;
+    }
+    @media (max-width: 700px) {
+      .page { width: calc(100% - 36px); padding-top: 42px; }
+      .heading { margin-bottom: 34px; }
+      .projects { grid-template-columns: 1fr; gap: 14px; }
+      .project { min-height: 260px; padding: 20px; }
+      .count { font-size: 9px; }
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <nav>
-      <a class="brand" href="#home">S.</a>
-      <div class="nav-links">
-        <a href="#about">About</a><a href="#work">Work</a><a href="#contact">Contact</a>
-      </div>
-    </nav>
+  <main class="page">
+    <header class="heading">
+      <h1>Selected work.</h1>
+      <span class="count">02 / Projects</span>
+    </header>
 
-    <main>
-      <header class="hero" id="home">
-        <p class="eyebrow">Independent Creative · 3D & Interactive</p>
-        <h1>Shreyan<span style="color:var(--accent)">.</span></h1>
-        <div class="hero-bottom">
-          <p class="intro">Building worlds, shaping forms and creating experiences through 3D art, game design and motion.</p>
-          <span class="scroll">Scroll to explore ↓</span>
-        </div>
-      </header>
-
-      <section id="about">
-        <div class="section-head"><h2>A little about me.</h2><span>01 / About</span></div>
-        <div class="about-grid">
-          <p class="about-copy">I’m a multidisciplinary artist exploring the space between design and digital experiences. From detailed 3D assets to immersive environments, I bring ideas to life through form, atmosphere and interaction.</p>
-          <div class="skills">
-            <div class="skill">3D Modelling <small>01</small></div>
-            <div class="skill">Character & Creature Design <small>02</small></div>
-            <div class="skill">Hard Surface & Soft Surface <small>03</small></div>
-            <div class="skill">Game Design <small>04</small></div>
-            <div class="skill">Level & Environment Design <small>05</small></div>
-            <div class="skill">Lighting & Look Development <small>06</small></div>
-            <div class="skill">Motion Graphics <small>07</small></div>
-            <div class="skill">Sound Design <small>08</small></div>
+    <section class="projects" aria-label="Selected projects">
+      <a class="project" href="#3d-art">
+        <div class="visual">3D / 01</div>
+        <div class="project-info">
+          <div>
+            <h2>3D Art &amp; Assets</h2>
+            <p class="description">Modelling · Texturing · Look Development</p>
           </div>
+          <span class="number">01 ↗</span>
         </div>
-      </section>
+      </a>
 
-      <section id="work">
-        <div class="section-head"><h2>Selected work.</h2><span>02 / Projects</span></div>
-        <div class="projects">
-          <a class="project" href="#contact"><div class="project-visual">3D / 01</div><div class="project-meta"><div><h3>3D Art & Assets</h3><p>Modelling · Texturing · Look Development</p></div><span class="number">01 ↗</span></div></a>
-          <a class="project" href="#contact"><div class="project-visual">WORLDS</div><div class="project-meta"><div><h3>World Building</h3><p>Environment · Level Design · Lighting</p></div><span class="number">02 ↗</span></div></a>
-          <a class="project" href="#contact"><div class="project-visual">PLAY</div><div class="project-meta"><div><h3>Interactive Experiences</h3><p>Game Design · Gameplay · Prototyping</p></div><span class="number">03 ↗</span></div></a>
-          <a class="project" href="#contact"><div class="project-visual">MOTION</div><div class="project-meta"><div><h3>Motion & Sound</h3><p>Motion Graphics · Animation · Sound Design</p></div><span class="number">04 ↗</span></div></a>
+      <a class="project" href="#world-building">
+        <div class="visual">WORLDS</div>
+        <div class="project-info">
+          <div>
+            <h2>World Building</h2>
+            <p class="description">Environment · Level Design · Lighting</p>
+          </div>
+          <span class="number">02 ↗</span>
         </div>
-      </section>
+      </a>
 
-      <section id="contact" class="contact">
-        <div><p class="eyebrow">Have a project in mind?</p><h2>Let's make<br>something.</h2></div>
-        <div class="contact-side">Available for collaborations<br><a href="mailto:hello@example.com">hello@example.com</a><br><a href="#home">Back to top ↑</a></div>
-      </section>
-    </main>
-    <footer><span>© 2026 Shreyan</span><span>Designed with intent.</span><span>Portfolio / 001</span></footer>
-  </div>
+      <a class="project" href="#interactive-experiences">
+        <div class="visual">PLAY</div>
+        <div class="project-info">
+          <div>
+            <h2>Interactive Experiences</h2>
+            <p class="description">Game Design · Gameplay · Prototyping</p>
+          </div>
+          <span class="number">03 ↗</span>
+        </div>
+      </a>
+
+      <a class="project" href="#motion-sound">
+        <div class="visual">MOTION</div>
+        <div class="project-info">
+          <div>
+            <h2>Motion &amp; Sound</h2>
+            <p class="description">Motion Graphics · Animation · Sound Design</p>
+          </div>
+          <span class="number">04 ↗</span>
+        </div>
+      </a>
+    </section>
+  </main>
 </body>
 </html>
